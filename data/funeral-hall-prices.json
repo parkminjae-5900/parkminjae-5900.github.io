@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026-11-30T15:24:10.144679+00:00",
+  "updatedAt": "2026-12-01T06:50:50.202626+00:00",
   "source": {
     "name": "최신 공식 홈페이지 가격 우선 DB",
     "note": "A=장례식장 공식 홈페이지, B=검증된 2차 가격 미러. 미확인 시설은 2023 공시 기준값 사용."
@@ -1230,7 +1230,7 @@
     {
       "facilityName": "목포시의료원장례식장",
       "address": "전라남도 목포시 이로로 18 (용해동, 목포시의료원)",
-      "verifiedAt": "2026-11-26T22:18:56.059420+00:00",
+      "verifiedAt": "2026-12-01T06:50:07.906938+00:00",
       "sourceName": "장례식장 공식 홈페이지 공개가격",
       "sourceUrl": "https://www.mokpomc.or.kr/bbs/content.php?co_id=2_8",
       "sourceGrade": "A",
