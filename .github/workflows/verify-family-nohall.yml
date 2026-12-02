@@ -40,6 +40,8 @@ jobs:
           fc-match ':lang=ko'
       - name: Verify real desktop/mobile and no-JavaScript directory
         run: python scripts/verify_family_nohall_browser.py --out family-nohall-browser-output
+      - name: Verify province and burial search entry points
+        run: python scripts/verify_search_discovery_browser.py --out search-discovery-browser-output
       - name: Verify unchanged calculator flow on mobile and desktop
         run: |
           npm install --prefix /tmp/estimate-qa 'playwright@1.58.0'
@@ -53,6 +55,7 @@ jobs:
           name: family-nohall-browser-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             family-nohall-browser-output
+            search-discovery-browser-output
             qa-output
           if-no-files-found: error
           retention-days: 14

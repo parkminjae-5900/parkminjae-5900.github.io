@@ -2,7 +2,7 @@
 (() => {
   const input = document.querySelector('#hall-filter');
   const status = document.querySelector('#filter-status');
-  const cards = [...document.querySelectorAll('[data-facility-id]')];
+  const cards = [...document.querySelectorAll('article[data-facility-id],article[data-burial-id]')];
   if (!input || !status) return;
   input.addEventListener('input', () => {
     const query = input.value.normalize('NFC').trim().toLocaleLowerCase('ko');

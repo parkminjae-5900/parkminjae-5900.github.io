@@ -86,7 +86,8 @@ class FamilyNoHallTests(unittest.TestCase):
         nodes = tree.getroot().findall('{*}url')
         urls = [n.find('{*}loc').text for n in nodes]
         self.assertEqual(len(urls), len(set(urls)))
-        self.assertEqual(sum('/funeral-halls/' in url for url in urls), 27)
+        self.assertEqual(sum('/funeral-halls/' in url and '/provinces/' not in url for url in urls), 27)
+        self.assertEqual(sum('/funeral-halls/provinces/' in url for url in urls), 18)
         self.assertFalse(any('/seo-combos/' in url for url in urls))
         self.assertNotIn(photos.BASE+'area-incheon-junggu-funeral.html', urls)
         combos = list((ROOT/'seo-combos').glob('*.html'))
@@ -205,7 +206,7 @@ class FamilyNoHallTests(unittest.TestCase):
             card=re.search(r'<article[^>]*data-facility-id="'+ident+r'".*?</article>',source,re.S)[0]
             self.assertEqual(card.count('data-facility-photo="1"'),1)
             self.assertIn(photos.BASE+photo['asset_path'],card)
-            url=photos.BASE+str(matches[0].relative_to(ROOT))
+            url=photos.BASE+matches[0].relative_to(ROOT).as_posix()
             repaired,image=photos.repair_photo_page(source,url,photos.photo_policy(source,url))
             self.assertEqual(repaired,source)
             self.assertIsNone(image)

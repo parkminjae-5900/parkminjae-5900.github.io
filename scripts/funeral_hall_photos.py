@@ -217,7 +217,10 @@ def photo_policy(source, page_url, root=ROOT):
     alias_match = any(a['page'] == page and a['facility_id'] == ident for a in load_aliases(root, inputs))
     if ident and inputs[3].get(page) != ident and not provisional_match and not alias_match:
         raise ValueError('Page marker does not match exact facility canonical')
-    if directory and not re.fullmatch(r'funeral-halls/(?:index\.html|page-[2-9]\d*\.html|page-1\d+\.html)?', page):
+    from search_discovery import PROVINCES
+    discovery_pages = {f'{prefix}/{slug}.html' for prefix in ('funeral-halls/provinces','burial-places') for slug in PROVINCES.values()}
+    discovery_pages.update(prefix + suffix for prefix in ('funeral-halls/provinces/','burial-places/') for suffix in ('','index.html'))
+    if directory and page not in discovery_pages and not re.fullmatch(r'funeral-halls/(?:index\.html|page-[2-9]\d*\.html|page-1\d+\.html)?', page):
         raise ValueError('Directory marker cannot bypass another page image policy')
     return {'facility_id': ident, 'photo': photos.get(ident), 'directory': directory}
 

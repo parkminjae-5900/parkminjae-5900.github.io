@@ -384,6 +384,8 @@ def build(root=ROOT):
     new_indexable=sum(bool(r.get('index_candidate')) for r in reviews)
     stats = {'schema_version':1, 'regional_canonical_pages':len(regions), 'existing_facility_pages':len(pages), 'primary_facility_pages':sum(ident not in holds for ident in pages.values()), 'directory_source_records':len(records), 'directory_pages':len(chunks), 'new_source_reviewed_index_candidates':new_indexable, 'new_individual_noindex_pilots':len(pilots)-new_indexable, 'planned_unpublished_facility_pages':len(records)-len(set(pages.values()))-len(pilots), 'accepted_actual_photos':len(photos), 'photo_pending_records':len(records)-len(photos), 'held_records':len(holds), 'curated_content_pages':len(drafts['entries'])+len(reviews), 'raw_source_sha256':hashlib.sha256((root/'data/funeral-halls.json').read_bytes()).hexdigest(), 'note':'Regional URL count is not a count of current municipalities. Text quality is reviewed independently of photographs; release requires actual browser CI and visual review. Existing keyword-combination pages remain noindex.'}
     outputs['data/family-nohall-coverage.json'] = json.dumps(stats, ensure_ascii=False, indent=2)+'\n'
+    from search_discovery import enhance
+    enhance(root, outputs, raw, records, evidence, holds, photos, pilots, regions, card)
     return outputs, stats
 
 

@@ -85,6 +85,7 @@
     const href=(a.getAttribute("href")||"").trim();
     const text=(a.innerText||a.getAttribute("aria-label")||"").trim().slice(0,120);
     if(/^tel:/i.test(href)) send("phone_click",{link_url:href,link_text:text});
+    if(/^https:\/\/ongyeol-development\.parkmj0378\.chatgpt\.site(?:\/|$)/i.test(href)) send("ongyeol_open",{link_url:href,link_text:text});
     if(/kakao|pf.kakao|open.kakao|talk/i.test(href+" "+text)) send("kakao_click",{link_url:href,link_text:text});
     if(/견적|estimate|quote|calculator/i.test(href+" "+text)) send("estimate_click",{link_url:href,link_text:text});
     if(/상담|consult/i.test(href+" "+text)) send("consult_click",{link_url:href,link_text:text});
