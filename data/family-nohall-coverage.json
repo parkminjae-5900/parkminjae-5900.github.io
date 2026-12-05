@@ -12,6 +12,6 @@
   "photo_pending_records": 1078,
   "held_records": 7,
   "curated_content_pages": 22,
-  "raw_source_sha256": "1d457b2c7925d765bbcfabb9fdd7bab7c30b00ef135f756c3bfce075bf52dc8b",
+  "raw_source_sha256": "fb9f3e676f416686530de96162d8e946c0db2943640c03dd183b18a9787394d5",
   "note": "Regional URL count is not a count of current municipalities. Text quality is reviewed independently of photographs; release requires actual browser CI and visual review. Existing keyword-combination pages remain noindex."
 }
