@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026-12-10T06:50:34.486640+00:00",
+  "updatedAt": "2026-12-11T00:06:39.504726+00:00",
   "source": {
     "name": "최신 공식 홈페이지 가격 우선 DB",
     "note": "A=장례식장 공식 홈페이지, B=검증된 2차 가격 미러. 미확인 시설은 2023 공시 기준값 사용."
@@ -1382,7 +1382,7 @@
     {
       "facilityName": "서안동농협장례식장",
       "address": "경상북도 안동시 풍산읍 본마을길 36-22 (노리)",
-      "verifiedAt": "2026-12-05T14:18:22.718249+00:00",
+      "verifiedAt": "2026-12-11T00:04:34.201340+00:00",
       "sourceName": "장례식장 공식 홈페이지 공개가격",
       "sourceUrl": "https://s-andong.com/board/index.php?doc=program/doc.php&do_id=86",
       "sourceGrade": "A",
@@ -1516,7 +1516,7 @@
     {
       "facilityName": "안동전문장례식장",
       "address": "경상북도 안동시 강남로 5 안동전문장례식장 (수상동)",
-      "verifiedAt": "2026-12-05T14:18:31.425913+00:00",
+      "verifiedAt": "2026-12-11T00:04:41.787573+00:00",
       "sourceName": "장례식장 공식 홈페이지 공개가격",
       "sourceUrl": "http://www.8210101.com/price.html",
       "sourceGrade": "A",
