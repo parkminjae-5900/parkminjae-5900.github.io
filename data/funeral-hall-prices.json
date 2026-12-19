@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026-12-18T21:56:53.232419+00:00",
+  "updatedAt": "2026-12-19T01:17:13.528375+00:00",
   "source": {
     "name": "최신 공식 홈페이지 가격 우선 DB",
     "note": "A=장례식장 공식 홈페이지, B=검증된 2차 가격 미러. 미확인 시설은 2023 공시 기준값 사용."
@@ -9,7 +9,7 @@
     {
       "facilityName": "강원특별자치도 영월의료원장례식장",
       "address": "강원특별자치도 영월군 영월읍 중앙1로 59 (영흥리, 영월의료원)",
-      "verifiedAt": "2026-12-15T16:46:46.579082+00:00",
+      "verifiedAt": "2026-12-19T01:17:03.026239+00:00",
       "sourceName": "장례식장 공식 홈페이지 공개가격",
       "sourceUrl": "https://youngwol.org/bbs/board.php?bo_table=funeral_01",
       "sourceGrade": "A",
@@ -1972,7 +1972,7 @@
     {
       "facilityName": "원주의료원장례식장",
       "address": "강원특별자치도 원주시 서원대로 387 (개운동, 강원도원주의료원)",
-      "verifiedAt": "2026-12-15T16:46:52.112650+00:00",
+      "verifiedAt": "2026-12-19T01:17:07.885896+00:00",
       "sourceName": "장례식장 공식 홈페이지 공개가격",
       "sourceUrl": "https://www.kwmc.or.kr/use_guide/funeral.html",
       "sourceGrade": "A",
@@ -2126,7 +2126,7 @@
     {
       "facilityName": "청주시장례식장",
       "address": "충청북도 청주시 상당구 목련로 731 (월오동)",
-      "verifiedAt": "2026-12-15T16:45:19.295748+00:00",
+      "verifiedAt": "2026-12-19T01:15:30.940586+00:00",
       "sourceName": "장례식장 공식 홈페이지 공개가격",
       "sourceUrl": "http://xn--9n2b17qea800cca76r89j.com/bbs/content.php?co_id=59",
       "sourceGrade": "A",
@@ -2149,7 +2149,7 @@
     {
       "facilityName": "충주병원장례식장(주)",
       "address": "충청북도 충주시 중심1길 12 (문화동)",
-      "verifiedAt": "2026-12-15T16:45:44.964557+00:00",
+      "verifiedAt": "2026-12-19T01:16:01.499170+00:00",
       "sourceName": "장례식장 공식 홈페이지 공개가격",
       "sourceUrl": "http://www.chungjufuneral.net/?page_id=13802",
       "sourceGrade": "A",
